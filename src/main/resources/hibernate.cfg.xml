@@ -13,11 +13,10 @@
 <property name="hibernate.connection.username">root</property>
 <property name="hibernate.connection.password">Rama.devi7</property>
 
-<!-- ✅ FIX 1: Use correct dialect -->
 <property name="hibernate.dialect">org.hibernate.dialect.MySQL8Dialect</property>
 
-<!-- ✅ FIX 2: Force table creation -->
-<property name="hibernate.hbm2ddl.auto">create</property>
+<!-- ✅ USE THIS -->
+<property name="hibernate.hbm2ddl.auto">update</property>
 
 <property name="hibernate.show_sql">true</property>
 
